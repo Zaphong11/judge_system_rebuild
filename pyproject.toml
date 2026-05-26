@@ -1,0 +1,15 @@
+[project]
+name = "onlinejudgeapi"
+version = "0.1.0"
+description = "Re build online judge api with fastapi"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.136.3",
+    "uvicorn>=0.48.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.1.1",
+]
